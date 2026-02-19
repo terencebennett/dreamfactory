@@ -41,3 +41,14 @@ after.sh
 .vscode
 
 /.phpunit.cache
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+*.db
